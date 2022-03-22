@@ -1,17 +1,23 @@
 # Welcome to the Sonnendach wiki!
 ## How Sonnendach works:
 
-If you have a list of Adresses in switzerland in a .csv file, sonnendach can do the following:
-### It can write in your .csv file
-Sonnendach URL: 
-suitability:
-Image Filename Map:
+If you have in a .csv:
+1. the name of the street (Street): 
+2. the Number of the house (Number)
+3. the Postal code (Postal code)
+4. the Name of the City (City)
+
+It can write in your .csv file:
+
+Sonnendach URL: the url which results when you look up the respective adress on [sonnendach.ch](sonnendach.ch)
+suitability: the suitability as it is asessed by the federal office of energy on [sonnendach.ch](sonnendach.ch)
+Image Filename Map: the Filename of the screeshot it creates from the map
 Image Filename Production:  
-Image Filename qrcode: 
-PV Production 50 
-PV Production 75
-PV Production 100
-Value Electricity production
+Image Filename qrcode: the Filename of the screeshot it creates from the map
+PV Production 50: 
+PV Production 75: 
+PV Production 100: 
+Value Electricity production: 
 
 
 
