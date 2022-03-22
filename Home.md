@@ -3,8 +3,15 @@
 
 If you have a list of Adresses in switzerland in a .csv file, sonnendach can do the following:
 ### It can write in your .csv file
-Eignung
-
+Sonnendach URL: 
+suitability:
+Image Filename Map:
+Image Filename Production:  
+Image Filename qrcode: 
+PV Production 50 
+PV Production 75
+PV Production 100
+Value Electricity production
 
 
 
