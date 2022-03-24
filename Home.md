@@ -9,15 +9,15 @@ If you have in a .csv:
 
 It can write in your .csv file:
 
-Sonnendach URL: the url which results when you look up the respective adress on [sonnendach.ch](sonnendach.ch)
-suitability: the suitability as it is asessed by the federal office of energy on [sonnendach.ch](sonnendach.ch)
-Image Filename Map: the Filename of the screeshot it creates from the map
-Image Filename Production:  
-Image Filename qrcode: the Filename of the screeshot it creates from the map
-PV Production 50: 
-PV Production 75: 
-PV Production 100: 
-Value Electricity production: 
+* Sonnendach URL: the url which results when you look up the respective adress on [sonnendach.ch](sonnendach.ch)
+* suitability: the suitability as it is asessed by the federal office of energy on [sonnendach.ch](sonnendach.ch)
+* Image Filename Map: the Filename of the screeshot it creates from the map
+* Image Filename Production:  
+* Image Filename qrcode: the Filename of the screeshot it creates from the map
+* PV Production 50: 
+* PV Production 75: 
+* PV Production 100: 
+* Value Electricity production: 
 
 
 
